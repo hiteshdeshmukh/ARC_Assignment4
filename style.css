@@ -1,0 +1,373 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+.n1{
+   
+    display: flex;
+    align-items: center;
+    justify-content: space-between;  
+    font-size: small;
+    
+
+}
+
+.n1l1{
+    margin-left: 4px;
+}
+
+.n1u1{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    list-style-type: none;
+    
+}
+
+.p1{
+    width: 100%;
+    height: 100vh;
+    background-image: url(assets/h1.jpg);
+    background-size: cover;
+    color: white;
+    background-position-x: center;
+    padding: 20px;
+    padding-top: 40px;
+
+}
+
+
+
+.p2{
+    background-image: url(assets/hdd2.png);
+    background-size: cover;
+    height: 100vh;
+    color: rgb(79, 171, 247);
+    display: flex;
+    justify-content: end;
+
+}
+
+.p2s1{
+    
+    margin: 10px 20px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.p2h1{
+    align-self: start;
+
+}
+
+.p2i{
+    width: 15%; 
+    border-radius: 10px;
+    position: absolute;
+    bottom: 5%;
+    right: 5%;
+
+}
+
+
+
+
+.p3{
+    width: 100%;
+    height: 100vh;
+    padding: 20px;
+    background-color: rgb(13, 46, 108);
+
+    color: white;
+
+}
+
+.p3h1{
+   
+
+}
+
+.p3p1{
+    margin: 15px 0 15px 0;
+
+}
+
+.p3d1p{
+    border: solid rgb(255, 255, 255) 1px;
+    display: inline-block;
+    border-radius: 25px;
+    padding: 10px;
+    margin: 10px;
+
+}
+
+
+
+
+.p4{
+    width: 100%;
+    height: 100vh;
+    background-color: midnightblue;
+
+}
+
+.p4i1{
+    width: 100%;
+    height: 40%;
+    object-fit: cover;
+    object-position: center;
+
+}
+
+.p4t1{
+    padding: 15px;
+    font-weight: bold;
+    color: white;
+    
+}
+
+.p4c1{
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.p4cc1{
+    display: flex;
+    font-size: small;
+    margin-bottom: 10px;
+
+}
+
+.p4i4{
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    margin: 0 15px 0 0;
+
+}
+
+
+
+.p5s1{
+    background-image: url(assets/h1.jpg);
+    width: 100%;
+    height: 50vh;
+    background-size: cover;
+    padding: 15px 15px 0 15px;
+    
+}
+
+.p5s1d1{
+    height: 100%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    padding: 25px;
+}
+
+.p5s1p1{
+    font-weight: lighter;
+    color: gray;
+    
+
+}
+
+.p5s1h1{
+    margin-top: 15px;
+    margin-bottom: 10px;
+
+}
+
+
+.p5s1g1{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+}
+
+.p5s1d2{
+    margin-top: 15px;
+    width: 50%;
+    padding: 10px;
+}
+
+
+.p5s1n1{
+    color: rgb(60, 60, 255);
+
+}
+
+.p5s1t1{
+    margin-top: 5px;
+    color: grey;
+}
+
+
+
+
+
+
+
+
+
+
+
+.p6s1{
+    width: 100%;
+    
+    background-color: skyblue;
+    padding: 20px;
+    
+}
+
+.p6s1d{
+    background-color: white;
+    
+    border-radius: 10px;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 10px;
+    
+}
+
+.p6s1d1d , .p6s1d1d2{
+    background-image: url(assets/hd.jpg);
+    object-fit:scale-down;
+    border-radius: 10px;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 20px;
+    width: 100%;
+    height: 60vh;
+    
+    margin: 10px 0 10px 0;
+
+}
+
+.p6s1d1dd{
+    
+}
+
+.p6s1d1d2{
+    
+}
+
+.p6s1dh1{
+    margin-top: 10px;
+
+}
+
+
+.p6s1ddh1{
+    color: white;
+}
+
+.p6s1ddb1{
+    width:fit-content;
+    padding: 10px;
+    background-color: transparent;
+    color: white;
+    border-color: white;
+
+}
+
+
+
+
+.p7s1{
+    width: 100%;
+    padding: 10px;
+    background-color: purple;
+
+}
+
+.p7s1d{
+    width:100%;
+    display: flex;
+    justify-content: center;
+}
+
+.p7s1i1{
+    width: 150px;
+    height: 150px;
+    align-self: center;
+    border-radius: 10px;
+    
+}
+
+.p7s1d1{
+    padding: 15px;
+    color: white;
+}
+
+.p7s1b1{
+    padding: 10px 25px;
+    border-radius: 20px;
+    background-color: antiquewhite;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (min-width: 768px){
+
+    .p4{
+        display: flex;
+        align-items: center;
+    }
+
+    .p4i1{
+        height: 100%;
+        width: 50%;
+    
+    }
+
+    
+    .p6s1d1d2{
+        width: 48%;
+    }
+
+    .p6s1d1dd{
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+        
+    }
+
+
+    .p7s1{
+        width: 100%;
+        display: flex;
+        
+    }
+
+    .p7s1d{
+        width: 50%;
+    
+    }
+
+    
+    
+}
